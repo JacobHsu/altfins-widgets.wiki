@@ -10,6 +10,8 @@ Welcome to the altfins-widgets wiki!
 
 KDJ 金叉 同時或知後 MACD 金叉 在 MACD 金叉出現的第二根做多
 
+KDJ MACD 同時或先後金叉 做多  KDJ MACD 同時或先後死叉 做空
+
 
 # SAR
 
