@@ -1,4 +1,11 @@
 
+
+按 Win + R 開啟「執行」 
+
+``` shell
+%AppData%\Claude
+```
+
 claude_desktop_config.json
 
 ```
